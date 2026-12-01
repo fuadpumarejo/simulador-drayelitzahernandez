@@ -1,7 +1,7 @@
 {
   "name": "SKIND Aesthetic Center",
   "short_name": "SKIND",
-  "description": "Prototipo de gestión de agenda, tratamientos, inventario y simulación visual.",
+  "description": "Agenda, pacientes, tratamientos e inventario de SKIND.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
